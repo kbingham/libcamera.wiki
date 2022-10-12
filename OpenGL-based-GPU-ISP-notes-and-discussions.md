@@ -1,3 +1,7 @@
+### Existing/Alternative implementations
+
+- https://www.nxp.com/design/designs/i-mx8-software-image-signal-processing:SOFTISP-I.MX8
+
 
 ### 2022-10-12 - #dri-devel discussions about buffers/GBM
 ```
